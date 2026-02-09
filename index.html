@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Builder - Land Your Dream Job in 5 Minutes</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #1a1a1a; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        .hero { background: linear-gradient(135deg, #2563EB 0%, #1E40AF 100%); color: white; padding: 100px 20px; text-align: center; }
+        .hero h1 { font-size: clamp(2.5rem, 8vw, 4.5rem); font-weight: 700; margin-bottom: 20px; }
+        .hero p { font-size: 1.5rem; margin-bottom: 40px; opacity: 0.95; }
+        .cta-button { background: white; color: #2563EB; padding: 20px 50px; font-size: 1.3rem; font-weight: 600; border: none; border-radius: 50px; cursor: pointer; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .value-props { padding: 80px 20px; background: white; }
+        .value-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px; max-width: 1000px; margin: 0 auto; }
+        .value-item { text-align: center; padding: 30px; }
+        .value-icon { font-size: 3.5rem; margin-bottom: 20px; }
+        .value-item h3 { font-size: 1.6rem; margin-bottom: 15px; color: #2563EB; }
+        .testimonials { padding: 80px 20px; background: #F3F4F6; }
+        .testimonials h2 { text-align: center; font-size: 2.8rem; margin-bottom: 60px; }
+        .testimonial-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .testimonial { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); }
+        .steps { padding: 80px 20px; }
+        .steps h2 { text-align: center; font-size: 2.8rem; margin-bottom: 60px; }
+        .steps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; max-width: 1100px; margin: 0 auto; }
+        .step { text-align: center; padding: 40px; background: #F9FAFB; border-radius: 20px; }
+        .step-number { font-size: 3rem; font-weight: 700; color: #2563EB; margin-bottom: 20px; }
+        .pricing { padding: 80px 20px; background: #F3F4F6; }
+        .pricing h2 { text-align: center; font-size: 2.8rem; margin-bottom: 60px; }
+        .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; max-width: 1000px; margin: 0 auto; }
+        .pricing-card { background: white; border-radius: 20px; padding: 40px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        .price { font-size: 3.5rem; font-weight: 700; color: #2563EB; margin: 20px 0; }
+        .pricing-features { list-style: none; margin: 30px 0; text-align: left; }
+        .pricing-features li { padding: 12px 0; color: #666; }
+        .pricing-features li::before { content: '✓ '; color: #10B981; font-weight: bold; }
+        .cta-footer { background: linear-gradient(135deg, #2563EB 0%, #1E40AF 100%); color: white; padding: 80px 20px; text-align: center; }
+        footer { background: #1a1a1a; color: white; padding: 40px 20px; text-align: center; }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <div class="container">
+            <h1>Land Your Dream Job in 5 Minutes</h1>
+            <p>AI-powered resume that beats ATS and impresses recruiters</p>
+            <button class="cta-button">Create My Resume Free</button>
+        </div>
+    </section>
+
+    <section class="value-props">
+        <div class="container">
+            <div class="value-grid">
+                <div class="value-item">
+                    <div class="value-icon">⚡</div>
+                    <h3>5-Minute Setup</h3>
+                    <p>Upload your old resume or start fresh. Our AI does the heavy lifting.</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-icon">🤖</div>
+                    <h3>AI Optimization</h3>
+                    <p>Automatic keyword matching for your target role. Pass ATS filters.</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-icon">✅</div>
+                    <h3>ATS-Friendly</h3>
+                    <p>Formatted to pass automated screening systems at top companies.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <h2>Join 500+ Who Landed Jobs This Month</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <p>"Got 3 interviews within a week of using this. The AI knew exactly what to highlight!"</p>
+                    <p style="margin-top: 20px; font-weight: 600;">- Sarah M., Software Engineer</p>
+                    <p style="color: #F59E0B;">⭐⭐⭐⭐⭐</p>
+                </div>
+                <div class="testimonial">
+                    <p>"Landed my dream job at a Fortune 500. Best $19 I ever spent."</p>
+                    <p style="margin-top: 20px; font-weight: 600;">- Michael T., Product Manager</p>
+                    <p style="color: #F59E0B;">⭐⭐⭐⭐⭐</p>
+                </div>
+                <div class="testimonial">
+                    <p>"Finally passed the ATS! Had been applying for months with no luck before this."</p>
+                    <p style="margin-top: 20px; font-weight: 600;">- Jessica L., Marketing Specialist</p>
+                    <p style="color: #F59E0B;">⭐⭐⭐⭐⭐</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="steps">
+        <div class="container">
+            <h2>How It Works</h2>
+            <div class="steps-grid">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Upload or Start Fresh</h3>
+                    <p>Upload your existing resume or answer a few quick questions about your experience.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>AI Analyzes & Optimizes</h3>
+                    <p>Our AI matches keywords, improves formatting, and highlights your best achievements.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Download & Apply</h3>
+                    <p>Get your professional, ATS-ready resume instantly. Start applying with confidence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing">
+        <div class="container">
+            <h2>Choose Your Plan</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Free</h3>
+                    <div class="price">$0</div>
+                    <ul class="pricing-features">
+                        <li>Basic template</li>
+                        <li>Manual editing</li>
+                        <li>PDF download</li>
+                    </ul>
+                    <button class="cta-button" style="width: 100%;">Get Started</button>
+                </div>
+                
+                <div class="pricing-card" style="border: 3px solid #2563EB;">
+                    <h3>Pro</h3>
+                    <div class="price">$19</div>
+                    <ul class="pricing-features">
+                        <li>Premium templates</li>
+                        <li>AI optimization</li>
+                        <li>ATS keyword matching</li>
+                        <li>Cover letter included</li>
+                    </ul>
+                    <button class="cta-button" style="width: 100%;">Get Started</button>
+                </div>
+                
+                <div class="pricing-card">
+                    <h3>Unlimited</h3>
+                    <div class="price">$49<span style="font-size: 1rem;">/mo</span></div>
+                    <ul class="pricing-features">
+                        <li>Everything in Pro</li>
+                        <li>Unlimited resumes</li>
+                        <li>Multiple versions</li>
+                        <li>Priority support</li>
+                    </ul>
+                    <button class="cta-button" style="width: 100%;">Get Started</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-footer">
+        <div class="container">
+            <h2>Ready to Land Your Dream Job?</h2>
+            <p>Join thousands of job seekers who upgraded their resume with AI</p>
+            <button class="cta-button">Create My Resume Free</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 AI Resume Builder. All rights reserved.</p>
+        <p style="margin-top: 10px;"><a href="#" style="color: #2563EB;">Privacy</a> • <a href="#" style="color: #2563EB;">Terms</a></p>
+    </footer>
+</body>
+</html>
